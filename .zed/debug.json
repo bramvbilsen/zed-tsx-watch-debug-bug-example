@@ -1,0 +1,10 @@
+[
+    {
+        "label": "Server",
+        "type": "node-terminal",
+        "request": "launch",
+        "command": "npm run start",
+        "adapter": "JavaScript",
+        "skipFiles": ["<node_internals>/**"],
+    },
+]
